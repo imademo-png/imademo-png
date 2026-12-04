@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76">
+  <defs>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4fc3f7"/>
+      <stop offset="100%" stop-color="#0277bd"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".85"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity=".1"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="50%" cy="75%" r="65%">
+      <stop offset="0%" stop-color="#b9f6ca"/>
+      <stop offset="60%" stop-color="#43a047"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </radialGradient>
+    <filter id="shadow" x="-10%" y="-30%" width="120%" height="180%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2.5" flood-color="#01579b" flood-opacity=".6"/>
+    </filter>
+    <clipPath id="c"><rect x="4" y="6" width="892" height="64" rx="32"/></clipPath>
+    
+    <radialGradient id="bub" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="18%" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset="60%" stop-color="#e1f5fe" stop-opacity=".08"/>
+      <stop offset="88%" stop-color="#b3e5fc" stop-opacity=".45"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity=".9"/>
+    </radialGradient>
+  </defs>
+  <rect x="4" y="6" width="892" height="64" rx="32" fill="url(#pill)"/>
+  <g clip-path="url(#c)"><g opacity="0.66"><circle cx="592" cy="85" r="7.8" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 16 -46" dur="10.3s" begin="-3.9s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.61"><circle cx="541" cy="75" r="9.5" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 20 -52" dur="15.0s" begin="-6.6s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.89"><circle cx="737" cy="30" r="4.5" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; -24 -61" dur="15.2s" begin="-6.1s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.60"><circle cx="824" cy="70" r="4.5" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; -4 -91" dur="9.8s" begin="-9.3s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.62"><circle cx="281" cy="81" r="5.1" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 16 -77" dur="10.5s" begin="-0.5s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.84"><circle cx="377" cy="78" r="7.2" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 23 -63" dur="13.3s" begin="-0.4s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.60"><circle cx="597" cy="56" r="11.8" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; -13 -77" dur="12.3s" begin="-8.3s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.72"><circle cx="460" cy="98" r="6.9" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 1 -47" dur="13.5s" begin="-11.1s" repeatCount="indefinite"/></circle></g>
+<g opacity="0.62"><circle cx="385" cy="59" r="5.8" fill="url(#bub)"><animateTransform attributeName="transform" type="translate" values="0 0; 10 -50" dur="15.9s" begin="-8.8s" repeatCount="indefinite"/></circle></g></g>
+  <path d="M36 8 H 864 A 30 30 0 0 1 892 34 C 594.0 30, 297.0 30, 8 34 A 30 30 0 0 1 36 8 Z" fill="url(#gloss)" fill-opacity=".75"/>
+  <rect x="4" y="6" width="892" height="64" rx="32" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="2"/>
+  <circle cx="44" cy="38.0" r="20" fill="url(#orb)" stroke="#fff" stroke-width="2"/>
+  <ellipse cx="44" cy="29.0" rx="13" ry="7" fill="#fff" fill-opacity=".75"/>
+  <text x="78" y="48.0" font-family="'Segoe UI', 'Frutiger', 'Myriad Pro', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="700" fill="#fff" filter="url(#shadow)">About Me</text>
+</svg>
